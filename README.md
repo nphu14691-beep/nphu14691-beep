@@ -19,5 +19,4 @@
 
 ---
 [![](https://komarev.com/ghpvc/?username=nphu14691-beep&icon=0&color=0)](https://visitcount.itsvg.in)
-[![LeetCode Streak](https://shields.io)](https://leetcode.com/u/THE-PHU/)
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
