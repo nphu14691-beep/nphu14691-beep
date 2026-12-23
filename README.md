@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Nguyen Tran The Phu</h1>
+<h1 align="center">Hi 👋, I'm The Phu</h1>
 <h3 align="center">Mathematics</h3>
 
 <h3 align="left">Connect with me:</h3>
